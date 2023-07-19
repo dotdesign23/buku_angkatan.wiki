@@ -1,4 +1,4 @@
-# Buku Angkatan Berbasis Github
+
 
 Untuk memulai membuat buku angkatan diperlukan beberapa software yang harus terpasang di komputer anda, sebagai berikut:
 * [Git](https://git-scm.com)
